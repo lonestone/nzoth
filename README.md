@@ -211,3 +211,7 @@ Built on top of:
 
 Logo by [Alexandra Chaillou](https://fr.linkedin.com/in/alexandra-chaillou-aa56b9b4)
 
+
+# License
+
+MIT, see [LICENSE](./LICENSE).
