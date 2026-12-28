@@ -66,4 +66,4 @@ For full documentation, examples, and API reference, visit the [GitHub repositor
 
 ## License
 
-UNLICENSED - ©Lonestone - Pierrick Bignet 
+MIT, see [LICENSE](./LICENSE). © Lonestone. Created by Pierrick Bignet.
